@@ -1,11 +1,12 @@
-## Classification
+# Classification
+The Sulu Commerce Reports are classified as follows:
 * Performance indicators
 * Customer engagement indicators
 * Payment reports
 * Product-specific reports
 * Error reports
 
-### Performance indicators
+## Performance indicators
 This reports are focussing on financial performance indicators for a specified period:
 * Total turn over
 * Turn over per manufacturer
@@ -13,6 +14,9 @@ This reports are focussing on financial performance indicators for a specified p
 * Turn over per country / region / market
 * Average daily turn over
 * Average order value
+
+### Total turn over
+All placed orders are stored within the Sulu order management module. The report can be generated via Elastic Search or through a normal database query.
 
 ## Types of reports
 There are three types of reports in Sulu:
