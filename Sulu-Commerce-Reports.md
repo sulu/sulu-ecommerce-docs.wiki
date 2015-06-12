@@ -1,1 +1,1 @@
-Umsartkennzahlen
+Umsatzkennzahlen
