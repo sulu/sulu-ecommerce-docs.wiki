@@ -1,17 +1,32 @@
-### Overview
+## Classification
+* Performance indicators
+* Customer engagement indicators
+* Payment reports
+* Product-specific reports
+* Error reports
+
+### Performance indicators
+This reports are focussing on financial performance indicators for a specified period:
+* Total turn over
+* Turn over per manufacturer
+* Turn over per client
+* Turn over per country / region / market
+* Average daily turn over
+* Average order value
+
+## Types of reports
 There are three types of reports in Sulu:
 * Charts
-* KPI´s
+* Key data
 * Lists
 
-Within the Sulu Admin the reports are available in the dashboard and also in a special reporting area. 
+Within the Sulu Admin these types of reports are available in the dashboard and also in the reports area. 
 
-### Dashboard
+## Dashboard
 The dashboard is viewed after login and supports drag-and-drop widgets for user-specific customization. There are three types of different widgets:
 * Chart widget
 * KPI widget 
 * Short list widget
 
 A widget can be added, moved and deleted by the user.
-
 
