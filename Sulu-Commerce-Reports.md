@@ -1,5 +1,5 @@
 # Classification
-The Sulu Commerce Reports are classified as follows:
+The Sulu Commerce reports are classified as follows:
 * Performance indicators
 * Customer engagement indicators
 * Payment reports
